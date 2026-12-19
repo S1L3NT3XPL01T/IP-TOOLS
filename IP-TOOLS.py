@@ -18,7 +18,7 @@ except ImportError as e:
 class IPToolsManager:
     def __init__(self):
         self.version = "3.0"
-        self.author = "Amirprx3"
+        self.author = "S1L3NT_3XPL01T"
         self.tools = {
             1: {"name": "IP-FINDER", "module": "IP_finder", "description": "Enhanced IP lookup with geolocation"},
             2: {"name": "PORT-SCANNER", "module": "port_scanner", "description": "Fast multi-threaded port scanner"},
@@ -59,7 +59,7 @@ class IPToolsManager:
 ║                                                                               ║
 ║  Version: {self.version}                                                                 ║
 ║  Author: {self.author}                                                             ║
-║  GitHub: https://github.com/Amirprx3                                          ║
+║  GitHub: https://github.com/S1L3NT3XPL01T                                          ║
 ║  OS: {platform.system()} {platform.release()}                                                               ║
 ║                                                                               ║
 ╚═══════════════════════════════════════════════════════════════════════════════╝
@@ -137,8 +137,8 @@ class IPToolsManager:
 ║   • Added progress indicators and loading animations                          ║
 ║                                                                               ║
 ║  [+] CONTACT:                                                                 ║
-║   GitHub: https://github.com/Amirprx3                                         ║
-║   Original Author: Amirprx3                                                   ║
+║   GitHub: https://github.com/S1L3NT3XPL01T                                         ║
+║   Original Author: S1L3NT3XPL01T                                                   ║
 ║   Enhanced Version: {datetime.now().year}                                                      ║
 ║                                                                               ║
 ╚═══════════════════════════════════════════════════════════════════════════════╝
