@@ -42,8 +42,8 @@ $$    $$/ $$ |  $$ |$$       |$$    $$/ $$ | $$  |      $$$/    $$$ |$$ |  $$ |$
  $$$$$$/  $$/   $$/ $$$$$$$$/  $$$$$$/  $$/   $$/       $$/      $$/ $$/   $$/  $$$$$$/  $$$$$$/  $$$$$$/  
 
 Enhanced WHOIS Checker v3.0
-made by: Amirprx3 (Enhanced)
-github: https://github.com/Amirprx3  
+made by: S1L3NT_3XPL01T (Enhanced)
+github: https://github.com/S1L3NT3XPL01T  
             '''
         )
 
