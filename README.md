@@ -2,7 +2,7 @@
 
 [![Python Version](https://img.shields.io/badge/Python-3.6%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Stars](https://img.shields.io/github/stars/Amirprx3/IP-TOOLS.svg)](https://github.com/Amirprx3/IP-TOOLS/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/S1L3NT3XPL01T/IP-TOOLS.svg)](https://github.com/S1L3NT3XPL01T/IP-TOOLS/stargazers)
 
 <p align="center">
   <a href="#persian"><strong>(توضیحات فارسی) Persian description</strong></a>
@@ -157,7 +157,7 @@ A tool for in-depth querying and analysis of domain registration information.
 
 1.  First, clone the project from GitHub:
     ```bash
-    git clone https://github.com/Amirprx3/IP-TOOLS.git
+    git clone https://github.com/S1L3NT3XPL01T/IP-TOOLS.git
     cd IP-TOOLS_V3
     ```
 
@@ -351,7 +351,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 1.  ابتدا پروژه را از گیت‌هاب کلون کنید:
     ```bash
-    git clone https://github.com/Amirprx3/IP-TOOLS.git
+    git clone https://github.com/S1L3NT3XPL01T/IP-TOOLS.git
     cd IP-TOOLS_V3
     ```
 
